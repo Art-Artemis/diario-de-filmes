@@ -1,0 +1,9 @@
+
+api/.venv/
+api/__pycache__/
+*.pyc
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+.DS_Store
+Thumbs.db
